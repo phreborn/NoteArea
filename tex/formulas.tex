@@ -668,3 +668,68 @@ $F(x,y)$在$(x_0(\alpha),y_0(\alpha))$处沿曲线$g(x,y)=0$切线方向的方�
 由于$g(x,y)=0$等同于$\partial_\alpha F=0$，
 也可以说$(x_0,y_0)_c$满足$\partial_x F=0,\partial_y F=0,\partial_\alpha F=0$
 
+
+\subsection{}
+
+坐标系$x=\{x^{\mu}\}$
+
+如果把$g_{\mu\nu}(x)$和$g_{\mu\nu}(x+dx^\sigma)$各自的取值看成孤立的、互不相干的，
+那么光对比$g_{\mu\nu}(x)$和$g_{\mu\nu}(x+dx^\sigma)$我们只能获得$\overrightarrow{e}_{\mu}$的长度变化了多少、$\overrightarrow{e}_{\mu}$与$\overrightarrow{e}_{\nu}$之间的夹角变化了多少这些信息
+
+事实上$g_{\mu\nu}(x)=\overrightarrow{e}_{\mu}(x)\cdot\overrightarrow{e}_{\nu}(x)$，
+而$\overrightarrow{e}(x)$与$\overrightarrow{e}(x+dx)$之间需要满足：
+\begin{equation}
+    \begin{split}
+    &\overrightarrow{e}_{\mu}(x)+\overrightarrow{e}_{\nu}(x+dx^{\mu})=\overrightarrow{e}_{\nu}(x)+\overrightarrow{e}_{\mu}(x+dx^{\nu})\\
+    &\partial_\mu\overrightarrow{e}_{\nu}dx^{\mu}=\partial_\nu\overrightarrow{e}_{\mu}dx^{\nu}\\
+    \end{split}
+\end{equation}
+
+\begin{equation}
+    \begin{split}
+    &\partial_\mu g_{\rho\sigma}\\
+    =&\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\rho}\cdot\partial_\mu\overrightarrow{e}_{\sigma}\\
+    \\
+    &\partial_\mu g_{\rho\sigma}dx^\mu+\partial_\rho g_{\mu\sigma}dx^\rho-\partial_\sigma g_{\rho\mu}dx^\sigma\\
+    =&(\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\rho}\cdot\partial_\mu\overrightarrow{e}_{\sigma})dx^\mu
+    +(\partial_\rho\overrightarrow{e}_{\mu}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\mu}\cdot\partial_\rho\overrightarrow{e}_{\sigma})dx^\rho
+    -(\partial_\sigma\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\mu}+\overrightarrow{e}_{\rho}\cdot\partial_\sigma\overrightarrow{e}_{\mu})dx^\sigma\\
+    =&(\partial_\mu\overrightarrow{e}_{\rho}dx^\mu+\partial_\rho\overrightarrow{e}_{\mu}dx^\rho)\cdot\overrightarrow{e}_{\sigma}\\
+    =&2\partial_\mu\overrightarrow{e}_{\rho}dx^\mu\cdot\overrightarrow{e}_{\sigma}\\
+    \end{split}
+\end{equation}
+
+$\{\overrightarrow{e}_{\mu}(x)\}$和$\{\overrightarrow{e}_{\mu}(x+dx^{\rho})\}$
+构成两个不同的向量空间（一个空间的矢量不一定能写成另一个空间的一套完备基矢的线性组合），
+要比较$\{\overrightarrow{e}_{\mu}(x)\}$空间的矢量$\overrightarrow{V}(x)$
+和$\{\overrightarrow{e}_{\mu}(x+dx^{\rho})\}$空间的矢量$\overrightarrow{V}(x+dx^{\rho})$，
+可以先把$\overrightarrow{V}(x)$投影到$\{\overrightarrow{e}_{\mu}(x+dx^{\rho})\}$空间：
+$\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}=\overrightarrow{e}_{\mu}(x+dx^{\rho})\overrightarrow{e}^{\mu}(x+dx^{\rho})\cdot\overrightarrow{V}(x)$，
+然后在$\{\overrightarrow{e}_{\mu}(x+dx^{\rho})\}$空间
+比较投影$\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}$
+和$\overrightarrow{V}(x+dx^{\rho})$：
+
+\begin{equation}
+    \begin{split}
+        &\text{比较}\overrightarrow{V}(x+dx^{\rho})\text{和}\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}
+        \text{在}\overrightarrow{e}_{\nu}(x+dx^{\rho})\text{方向的分量}\\
+        &\overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot\overrightarrow{V}(x+dx^{\rho})=V^{\nu}(x+dx^{\rho})\\
+        &\overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}
+        =\overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot(\overrightarrow{e}_{\mu}(x+dx^{\rho})\overrightarrow{e}^{\mu}(x+dx^{\rho})\cdot\overrightarrow{V}(x))
+        =\overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot\overrightarrow{V}(x)\\
+        \\
+        &V^{\nu}(x+dx^{\rho}) - \overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot\overrightarrow{V}(x)\\
+        =&(V^{\nu}(x)+\partial_\rho V^{\nu}dx^{\rho})
+        -(\overrightarrow{e}^{\nu}(x)+\partial_\rho\overrightarrow{e}^{\nu}dx^{\rho})\cdot\overrightarrow{V}(x)\\
+        =&\partial_\rho V^{\nu}dx^{\rho}-\partial_\rho\overrightarrow{e}^{\nu}dx^{\rho}\cdot\overrightarrow{V}(x)\\
+        =&(\partial_\rho V^{\nu}-\partial_\rho\overrightarrow{e}^{\nu}\cdot\overrightarrow{V}(x))dx^{\rho}\\
+        \\
+        &\text{定义算符}\nabla_{\rho}\text{：}\\
+        &\nabla_{\rho}V^{\nu}
+        =\frac{V^{\nu}(x+dx^{\rho}) - \overrightarrow{e}^{\nu}(x+dx^{\rho})\cdot\overrightarrow{V}(x)}{dx^{\rho}}
+        =\partial_\rho V^{\nu}-\partial_\rho\overrightarrow{e}^{\nu}\cdot\overrightarrow{V}(x)\\
+    \end{split}
+\end{equation}
+
+以上就是协变导数的几何图像
+
