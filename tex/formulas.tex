@@ -669,7 +669,7 @@ $F(x,y)$在$(x_0(\alpha),y_0(\alpha))$处沿曲线$g(x,y)=0$切线方向的方�
 也可以说$(x_0,y_0)_c$满足$\partial_x F=0,\partial_y F=0,\partial_\alpha F=0$
 
 
-\subsection{}
+\subsection{协变导数的几何图像}
 
 坐标系$x=\{x^{\mu}\}$
 
@@ -680,8 +680,10 @@ $F(x,y)$在$(x_0(\alpha),y_0(\alpha))$处沿曲线$g(x,y)=0$切线方向的方�
 而$\overrightarrow{e}(x)$与$\overrightarrow{e}(x+dx)$之间需要满足：
 \begin{equation}
     \begin{split}
-    &\overrightarrow{e}_{\mu}(x)+\overrightarrow{e}_{\nu}(x+dx^{\mu})=\overrightarrow{e}_{\nu}(x)+\overrightarrow{e}_{\mu}(x+dx^{\nu})\\
-    &\partial_\mu\overrightarrow{e}_{\nu}dx^{\mu}=\partial_\nu\overrightarrow{e}_{\mu}dx^{\nu}\\
+    &a\text{是}\mu\text{方向坐标的无穷小变化，}b\text{是}\nu\text{方向坐标的无穷小变化}\\
+    &a\overrightarrow{e}_{\mu}(x)+b\overrightarrow{e}_{\nu}(x+a)=b\overrightarrow{e}_{\nu}(x)+a\overrightarrow{e}_{\mu}(x+b)\\
+    &b\partial_\mu\overrightarrow{e}_{\nu}a=a\partial_\nu\overrightarrow{e}_{\mu}b\\
+    &\partial_\mu\overrightarrow{e}_{\nu}=\partial_\nu\overrightarrow{e}_{\mu}\\
     \end{split}
 \end{equation}
 
@@ -690,12 +692,13 @@ $F(x,y)$在$(x_0(\alpha),y_0(\alpha))$处沿曲线$g(x,y)=0$切线方向的方�
     &\partial_\mu g_{\rho\sigma}\\
     =&\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\rho}\cdot\partial_\mu\overrightarrow{e}_{\sigma}\\
     \\
-    &\partial_\mu g_{\rho\sigma}dx^\mu+\partial_\rho g_{\mu\sigma}dx^\rho-\partial_\sigma g_{\rho\mu}dx^\sigma\\
-    =&(\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\rho}\cdot\partial_\mu\overrightarrow{e}_{\sigma})dx^\mu
-    +(\partial_\rho\overrightarrow{e}_{\mu}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\mu}\cdot\partial_\rho\overrightarrow{e}_{\sigma})dx^\rho
-    -(\partial_\sigma\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\mu}+\overrightarrow{e}_{\rho}\cdot\partial_\sigma\overrightarrow{e}_{\mu})dx^\sigma\\
-    =&(\partial_\mu\overrightarrow{e}_{\rho}dx^\mu+\partial_\rho\overrightarrow{e}_{\mu}dx^\rho)\cdot\overrightarrow{e}_{\sigma}\\
-    =&2\partial_\mu\overrightarrow{e}_{\rho}dx^\mu\cdot\overrightarrow{e}_{\sigma}\\
+    &\partial_\mu g_{\rho\sigma}+\partial_\rho g_{\mu\sigma}-\partial_\sigma g_{\rho\mu}\\
+    =&(\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\rho}\cdot\partial_\mu\overrightarrow{e}_{\sigma})
+    +(\partial_\rho\overrightarrow{e}_{\mu}\cdot\overrightarrow{e}_{\sigma}+\overrightarrow{e}_{\mu}\cdot\partial_\rho\overrightarrow{e}_{\sigma})
+    -(\partial_\sigma\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\mu}+\overrightarrow{e}_{\rho}\cdot\partial_\sigma\overrightarrow{e}_{\mu})\\
+    =&(\partial_\mu\overrightarrow{e}_{\rho}+\partial_\rho\overrightarrow{e}_{\mu})\cdot\overrightarrow{e}_{\sigma}\\
+    =&2\partial_\mu\overrightarrow{e}_{\rho}\cdot\overrightarrow{e}_{\sigma}
+    =2\partial_\rho\overrightarrow{e}_{\mu}\cdot\overrightarrow{e}_{\sigma}\\
     \end{split}
 \end{equation}
 
@@ -732,4 +735,29 @@ $\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}=\overrightarrow{e}_{\mu}(x
 \end{equation}
 
 以上就是协变导数的几何图像
+
+\begin{equation}
+    \begin{split}
+        &\partial_\rho g^\nu_\mu=0\\
+        &\partial_\rho \overrightarrow{e}^{\nu}\cdot\overrightarrow{e}_{\mu}
+        +\overrightarrow{e}^{\nu}\cdot\partial_\rho\overrightarrow{e}_{\mu}=0\\
+        \\
+        &-\partial_\rho\overrightarrow{e}^{\nu}\cdot\overrightarrow{e}_{\mu}\\
+        =&\overrightarrow{e}^{\nu}\cdot\partial_\rho\overrightarrow{e}_{\mu}\\
+        =&g^{\nu\sigma}\overrightarrow{e}_{\sigma}\cdot\partial_\rho\overrightarrow{e}_{\mu}\\
+        =&g^{\nu\sigma}\frac{\partial_\rho g_{\mu\sigma}+\partial_\mu g_{\rho\sigma}-\partial_\sigma g_{\rho\mu}}{2}\\
+        \\
+        &\text{定义}\ \Gamma^\nu_{\rho\mu}
+        =\frac{1}{2}g^{\nu\sigma}(\partial_\rho g_{\mu\sigma}+\partial_\mu g_{\rho\sigma}-\partial_\sigma g_{\rho\mu})
+    \end{split}
+\end{equation}
+
+\begin{equation}
+    \begin{split}
+        &\nabla_{\rho}V^{\nu}\\
+        =&\partial_\rho V^{\nu}-\partial_\rho\overrightarrow{e}^{\nu}\cdot\overrightarrow{V}(x)\\
+        =&\partial_\rho V^{\nu}-\partial_\rho\overrightarrow{e}^{\nu}\cdot V^{\mu}\overrightarrow{e}_{\mu}\\
+        =&\partial_\rho V^{\nu}+\Gamma^\nu_{\rho\mu}V^{\mu}\\
+    \end{split}
+\end{equation}
 
