@@ -1,5 +1,6 @@
 \section{公式}
 
+
 \subsection{点电荷系的静电能}
 \begin{align}
     \phi =\frac{\rho(r_{source})\rho(r_{acceptor})}{4\pi \epsilon_0(r_{acceptor}-r_{source})^{2}}
@@ -28,6 +29,7 @@ $\vec{j}dV=\vec{j}(\vec{A}\cdot d\vec{l})=j\vec{n}_{0}(\vec{A}\cdot dl\vec{n}_{0
 \par
 $dV=Sdl\ v.s.\ dr^{3}$
 
+
 \subsection{构造法：比奥萨伐尔定律的启发 (没对)}
 已知：1）$F$的具体形式，2）$F$是某个矢量场$A$的旋度场，$F=\nabla\times A$，求：$A$。
 
@@ -37,6 +39,7 @@ $\vec{B}(\vec{r_{2}}) = \frac{\mu_0}{4\pi} \int \frac{\vec{j}(\vec{r_{1}}) \time
 
 也即，$\vec{F}=\nabla\times \vec{A}$，
 $\vec{A}(\vec{r_{2}}) = \frac{\mu_0}{4\pi} \int \frac{\vec{F}(\vec{r_{1}}) \times (\vec{r_{2}}-\vec{r_{1}})}{|\vec{r_{2}}-\vec{r_{1}}|^3} dV_{1}$
+
 
 \subsection{三维分部积分}
 希腊字母代表标量场，大写英文字母代表矢量场，与$\nabla$两两组合：
@@ -57,6 +60,7 @@ $\nabla \cdot (A\times B)$、$\nabla\times (A\times B)$
 1个场与（1个$\nabla$+1个场）组合：
 
 2个$\nabla$与1个场组合：
+
 
 \subsection{波函数、格林函数法}
 
@@ -218,6 +222,7 @@ $=\frac{1}{\textcolor{red}{r}}\int_{0\textcolor{red}{r}}^{1\textcolor{red}{r}} \
 
 这样构造出来的$\vec{A}$的旋度在$\theta-\varphi$平面上的分量自然等于$\vec{F}$在$\theta-\varphi$平面上的分量，
 只需验证$\vec{A}$的旋度在$r$方向上的分量是否等于$\vec{F}$在$r$方向上的分量
+
 
 \subsection{}
 
@@ -410,7 +415,6 @@ $c^{(2)}_i=\frac{\langle\phi^{(0)}_i| V\sum_{j\neq n}c^{(1)}_j|\phi^{(0)}_j\rang
 $\cdots$
 
 
-
 \subsection{积分方程迭代解含时微扰}
 
 $H=H^{(0)}+V(t)$
@@ -466,6 +470,7 @@ $c_i^{(1)}(t) = \delta_{in} + \frac{1}{i\hbar} \int_{0}^{t} e^{-i(E^{(0)}_n - E^
 %$|\phi(t)\rangle=e^{-iE^{(0)}_n t/\hbar} |\phi^{(0)}_n\rangle+\sum_{i} c_i(t) e^{-iE^{(0)}_i t/\hbar} |\phi^{(0)}_i\rangle$
 %？
 
+
 \subsection{欧拉示性数}
 
 a）先将多面体改造成每个面都只有三条边——如果一个面有多于三条边则在面内的顶点之间增加连线将原来的面分为多个由三条边围成的面，每增加一条边面的数量也加一——这样并不会改变多面体的欧拉示性数
@@ -475,6 +480,7 @@ b）完成上一步之后，开始移除顶点，每移除1个顶点要将连接
 新出现的面如果边数大于三，则施加a）步骤，再重复b）步骤；否则直接重复b）步骤
 
 如此进行，每重复一次顶点就会减少一个，直至最小多面体
+
 
 \subsection{$n$维曲率}
 
@@ -488,6 +494,15 @@ b）完成上一步之后，开始移除顶点，每移除1个顶点要将连接
     一维：&曲线  &长度  &端点     &主法向  &圆周  &圆周角\\
     二维：&曲面  &面积  &边界曲线  &法向  &球面  &立体角\\
 \end{tabular}
+
+\bigskip
+
+将3维空间里一个2维曲面上一点的法向量归一化后（成为只保留方向信息、长度为1的单位向量）平移到坐标原点，
+相当于一个任意2维曲面上的点到以原点为球心的单位球面上的点的映射
+
+这样，曲面上任意一条曲线就可以连续映射为单位球面上的一条曲线，
+如果曲线是闭合的，根据连续性，它在单位球面上的像也是一条闭合曲线，
+这条闭合曲线在单位球面上围出的区域就是一个立体角
 
 
 \subsection{角动量代数}
