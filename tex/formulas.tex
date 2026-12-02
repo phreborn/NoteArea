@@ -776,3 +776,92 @@ $\overrightarrow{V}^{proj}_{x\rightarrow x+dx^{\rho}}=\overrightarrow{e}_{\mu}(x
     \end{split}
 \end{equation}
 
+
+\subsection{基础统计力学三要点}
+
+一、三个分布
+
+二、三个系综
+
+三、从配分函数得到所有的宏观热力学函数
+
+\bigskip
+
+系综理论两个最重要的基础模型
+
+模型一，由两个可互相传热的子系统组成的孤立系统，分析它们的热平衡条件
+
+模型二，由一个小系统和外部大热库组成的孤立系统，本质上是模型一，
+两个子系统是这里的小系统和大热库，利用大热库总能量的相对稳定性可以只计算微观状态数的边缘变化
+
+\bigskip
+
+封闭系统一$\Omega(E_1;N_1,V_1)$
+
+封闭系统二$\Omega(E_2;N_2,V_2)$
+
+系统一跟系统二可以传热，系统一+系统二形成一个孤立系统，$E_1+E_2=Const$
+
+平衡的时候$\Omega(E_1;N_1,V_1)\times\Omega(E_2;N_2,V_2)$在约束$E_1+E_2=Const$下达到最大
+
+\bigskip
+
+①热平衡的过程只有传热$Q$的流动，即能量$E$改变，②达到热平衡系统状态数达到最大
+
+仅从这两个条件就可以推出温度（热平衡条件）的微观表达式
+
+$\Omega(E_1+\varepsilon;N_1,V_1)\times\Omega(E_2-\varepsilon;N_2,V_2)$对扰动$\varepsilon$求导取极值
+
+$\frac{\partial\Omega_1}{\partial E}\times\Omega_2-\Omega_1\times\frac{\partial\Omega_2}{\partial E}=0$
+
+$\frac{\frac{\partial\Omega_1}{\partial E}}{\Omega_1}=\frac{\frac{\partial\Omega_2}{\partial E}}{\Omega_2}$，
+即$\frac{\partial \ln \Omega_1}{\partial E}=\frac{\partial \ln \Omega_2}{\partial E}$就是热平衡条件，即此时系统一跟系统二温度相等（第零定律）
+
+由此可以把$\frac{\partial \ln \Omega}{\partial E}$作为温度的定义
+
+\bigskip
+
+模型二，小系统和大热库组成的孤立系统的总能量为$E$，小系统处于某个微观状态时的能量为$\varepsilon$，
+则大热库的能量为$E-\varepsilon$，此时大热库的微观状态数为$\Omega(E-\varepsilon)$，
+由于小系统的能量$\varepsilon$远小于大热库的能量$E-\varepsilon$，亦即$\varepsilon\ll E$，
+因此，
+\begin{equation}
+    \begin{split}
+       \Omega(E-\varepsilon)= \Omega(E)-\frac{\partial\Omega(E)}{\partial E}\varepsilon+\mathcal{O}(\varepsilon^2)
+    \end{split}
+\end{equation}
+此处我们采取第二种一阶近似的形式
+\begin{equation}
+    \begin{split}
+        \ln\Omega(E-\varepsilon)&=\ln\Omega(E)-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon+\mathcal{O}(\varepsilon^2)\\
+        \Omega(E-\varepsilon)&=\Omega(E)e^{-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon+\mathcal{O}(\varepsilon^2)}\\
+    \end{split}
+\end{equation}
+理由如下：
+
+1）$\varepsilon$的一阶项系数$\frac{\partial\ln\Omega(E)}{\partial E}$相比于$\frac{\partial\Omega(E)}{\partial E}$
+有明确的物理含义，即温度的倒数\qed
+
+2）对应于小系统的一种微观状态$i$，整个孤立系统可能的微观状态数为$1\times\Omega(E-\varepsilon_i)$，
+考虑小系统所有可能的微观状态，则整个孤立系统所有可能的微观状态数为$\sum_{i}\Omega(E-\varepsilon_i)$，
+于是，小系统处于微观状态$i$的概率为
+$\frac{\Omega(E-\varepsilon_i)}{\sum_{j}\Omega(E-\varepsilon_j)}$
+
+采用第一种一阶近似形式
+\begin{equation}
+    \begin{split}
+        \frac{\Omega(E-\varepsilon_i)}{\sum_{j}\Omega(E-\varepsilon_j)}
+        \approx\frac{\Omega(E)-\frac{\partial\Omega(E)}{\partial E}\varepsilon_i}{\sum_j \Omega(E)-\frac{\partial\Omega(E)}{\partial E}\varepsilon_j}
+    \end{split}
+\end{equation}
+
+采用第二种一阶近似形式
+\begin{equation}
+    \begin{split}
+       \frac{\Omega(E-\varepsilon_i)}{\sum_{j}\Omega(E-\varepsilon_j)}
+        \approx\frac{\Omega(E)e^{-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon_i}}{\sum_j \Omega(E)e^{-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon_j}} 
+        =\frac{e^{-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon_i}}{\sum_j e^{-\frac{\partial\ln\Omega(E)}{\partial E}\varepsilon_j}} 
+    \end{split}
+\end{equation}
+
+相比之下，好处显而易见\qed
