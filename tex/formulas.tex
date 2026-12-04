@@ -865,3 +865,111 @@ $\frac{\Omega(E-\varepsilon_i)}{\sum_{j}\Omega(E-\varepsilon_j)}$
 \end{equation}
 
 相比之下，好处显而易见\qed
+
+
+\subsection{泡利矩阵推导}
+
+对于$l=\frac{1}{2}$，$m=+\frac{1}{2},-\frac{1}{2}$
+
+$L_z|l=\frac{1}{2},m=\frac{1}{2}\rangle=\frac{\hbar}{2}|l=\frac{1}{2},m=\frac{1}{2}\rangle$
+
+$L_z|l=\frac{1}{2},m=-\frac{1}{2}\rangle=-\frac{\hbar}{2}|l=\frac{1}{2},m=-\frac{1}{2}\rangle$
+
+把$|l=\frac{1}{2},m=\frac{1}{2}\rangle$表示为$\begin{pmatrix}1\\0\end{pmatrix}$，
+$|l=\frac{1}{2},m=-\frac{1}{2}\rangle$表示为$\begin{pmatrix}0\\1\end{pmatrix}$
+
+则$L_z=\frac{\hbar}{2}\begin{pmatrix}1&0\\0&-1\end{pmatrix}$
+
+\bigskip
+
+$L_+\begin{pmatrix}1\\0\end{pmatrix}=0$
+
+$L_+\begin{pmatrix}0\\1\end{pmatrix}=\hbar\begin{pmatrix}1\\0\end{pmatrix}$
+
+$\Rightarrow L_+=\hbar\begin{pmatrix}0&1\\0&0\end{pmatrix}$
+
+\bigskip
+
+$L_-\begin{pmatrix}1\\0\end{pmatrix}=\hbar\begin{pmatrix}0\\1\end{pmatrix}$
+
+$L_-\begin{pmatrix}0\\1\end{pmatrix}=0$
+
+$\Rightarrow L_-=\hbar\begin{pmatrix}0&0\\1&0\end{pmatrix}$
+
+\bigskip
+
+$L_x=\frac{1}{2}(L_++L_-)=\frac{\hbar}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}$
+
+$L_y=\frac{1}{2i}(L_+-L_-)=\frac{\hbar}{2}\begin{pmatrix}0&-i\\i&0\end{pmatrix}$
+
+\bigskip
+
+泡利矩阵：
+$\sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix}$，
+$\sigma_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$，
+$\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$
+
+
+\subsection{三维转动}
+
+二维平面，一个以坐标原点为起点的矢量围绕坐标原点逆时针转过$\theta$角度，
+相当于矢量本身不动，坐标系绕坐标原点顺时针转过$\theta$角度
+
+旋转前的原（正交归一）坐标系为$x-y$，旋转后的新（正交归一）坐标系为$x'-y'$
+
+旋转过后，新坐标系的$x'$轴单位向量$\overrightarrow{i}'$在原坐标系中表示为
+$\cos \theta \overrightarrow{i}-\sin \theta \overrightarrow{j}$，
+$y'$轴单位向量$\overrightarrow{j}'$在原坐标系中表示为
+$\sin \theta \overrightarrow{i}+\cos \theta \overrightarrow{j}$
+
+则$x-y$中的任意矢量$\overrightarrow{V}=V_x\overrightarrow{i}+V_y\overrightarrow{j}$
+在$x'-y'$中表示为
+
+$V_x'=\overrightarrow{i}'\cdot \overrightarrow{V}=\cos \theta V_x-\sin \theta V_y$
+
+$V_y'=\overrightarrow{j}'\cdot \overrightarrow{V}=\sin \theta V_x+\cos \theta V_y$
+
+$\overrightarrow{V}=V_x'\overrightarrow{i}'+V_y'\overrightarrow{j}'
+=(\cos \theta V_x-\sin \theta V_y)\overrightarrow{i}'+(\sin \theta V_x+\cos \theta V_y)\overrightarrow{j}'$
+
+令$V=\begin{pmatrix}V_x\\V_y\end{pmatrix}$，
+则$V'=\begin{pmatrix}V_x'\\V_y'\end{pmatrix}
+=\begin{pmatrix}\cos \theta&-\sin \theta\\\sin \theta&\cos \theta\end{pmatrix}
+\begin{pmatrix}V_x\\V_y\end{pmatrix}$
+
+\bigskip
+
+同理，三维空间中$x-y$平面绕$z$轴的转动为
+\begin{equation}
+    \begin{split}
+        R_z(\theta)=
+        \begin{pmatrix}
+            \cos \theta&-\sin \theta & 0\\
+            \sin \theta&\cos \theta & 0\\
+            0&0&1\\
+        \end{pmatrix}
+    \end{split}
+\end{equation}
+$y-z$平面绕$x$轴的转动为
+\begin{equation}
+    \begin{split}
+        R_x(\theta)=
+        \begin{pmatrix}
+            1&0&0\\
+            0&\cos \theta&-\sin \theta\\
+            0&\sin \theta&\cos \theta\\
+        \end{pmatrix}
+    \end{split}
+\end{equation}
+$z-x$平面绕$y$轴的转动为
+\begin{equation}
+    \begin{split}
+        R_y(\theta)=
+        \begin{pmatrix}
+            \cos \theta&0&\sin \theta\\
+            0&1&0\\
+            -\sin \theta&0&\cos \theta\\
+        \end{pmatrix}
+    \end{split}
+\end{equation}
+
